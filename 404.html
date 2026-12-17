@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Oikos</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2B6094">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B6094'/%3E%3Cg fill='none' stroke='%23F3F0E7' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 29 32 13l19 16'/%3E%3Ccircle cx='32' cy='40' r='11'/%3E%3C/g%3E%3C/svg%3E">
+<!-- This page can be shown at any URL depth, so it carries its own styles and
+     works out the address of the home page by itself (see the script below). -->
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F4F1EC;color:#0F1A2B;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;text-align:center;padding:8vh 6vw}
+  svg{width:64px;height:64px;color:#2B6094;margin:0 auto 1.5rem;display:block}
+  .code{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:clamp(5rem,18vw,10rem);line-height:1;color:#2B6094;margin:0}
+  h1{font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.15;letter-spacing:-.02em;margin:1rem 0 .75rem}
+  p{max-width:520px;margin:0 auto 2rem;font-size:1.1rem}
+  a{display:inline-block;background:#2B6094;color:#fff;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.85rem;padding:1rem 2.1rem;border-radius:999px}
+  a:hover,a:focus-visible{background:#1A4268}
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21 24 6l18 15"/><circle cx="24" cy="31" r="10"/></svg>
+  <p class="code" aria-hidden="true">404</p>
+  <h1>This room doesn’t exist.</h1>
+  <p>The page you were looking for has moved or was never here. Let us show you back to the lobby.</p>
+  <a id="home" href="./">Back to the home page</a>
+</main>
+<script>
+  // GitHub Pages serves a project site from /repository-name/ and a user or
+  // custom-domain site from /. Find which one holds the stylesheet and link home.
+  (function () {
+    var link = document.getElementById('home');
+    var first = location.pathname.split('/')[1] || '';
+    var candidates = (first && first.indexOf('.') === -1) ? ['/' + first + '/', '/'] : ['/'];
+    (function next(i) {
+      if (i >= candidates.length) { link.href = '/'; return; }
+      fetch(candidates[i] + 'assets/css/site.css', { method: 'HEAD' })
+        .then(function (r) { if (r.ok) { link.href = candidates[i]; } else { next(i + 1); } })
+        .catch(function () { next(i + 1); });
+    })(0);
+  })();
+</script>
+</body>
+</html>
