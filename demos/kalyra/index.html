@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalyra Resort &amp; Spa · Aegean Sea · Design concept by Oikos</title>
+<meta name="description" content="Kalyra Resort &amp; Spa: a website design concept by Oikos for a seaside resort and spa on a Greek island. Kalyra is a fictional hotel.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B2545">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230B2545'/%3E%3Cpath d='M9 17a7 7 0 0 1 14 0' fill='none' stroke='%238FBFE6' stroke-width='2'/%3E%3Cpath d='M7 21c3-2 6 2 9 0s6-2 9 0' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Oikos demo ribbon -->
+<div class="ribbon">
+  <span>Design concept by <b>Oikos</b>. Kalyra is a fictional hotel.</span>
+  <a href="../../index.html#concepts">Back to all concepts</a>
+</div>
+
+<!-- Header -->
+<header class="header" data-header>
+  <div class="header__in">
+    <a class="logo" href="#top" aria-label="Kalyra Resort and Spa, home">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M11 21a9 9 0 0 1 18 0" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8.5 25.5c2.9-1.9 5.7 1.9 8.6 0s5.7-1.9 8.6 0 3.5 1 5.8 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <span class="logo__text"><span class="logo__name">Kalyra</span><span class="logo__sub">Resort &amp; Spa</span></span>
+    </a>
+    <nav class="nav" aria-label="Main" data-nav>
+      <ul>
+        <li><a href="#stay">Stay</a></li>
+        <li><a href="#dine">Dine</a></li>
+        <li><a href="#spa">Spa</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#island">The island</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header__tools">
+      <div class="lang">
+        <button class="lang__btn" type="button" aria-expanded="false" aria-controls="lang-menu" data-lang-btn>EN <span aria-hidden="true">▾</span><span class="sr-only">, change language</span></button>
+        <ul class="lang__menu" id="lang-menu" hidden data-lang-menu>
+          <li><a href="#" aria-current="true">English</a></li>
+          <li><a href="#" data-lang-demo>Ελληνικά</a></li>
+          <li><a href="#" data-lang-demo>Deutsch</a></li>
+        </ul>
+      </div>
+      <a class="btn btn--light btn--sm header__book" href="#contact">Contact</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-menu" data-burger><span></span><span></span><span class="sr-only">Menu</span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden data-mobile-menu>
+    <ul>
+      <li><a href="#stay">Stay</a></li>
+      <li><a href="#dine">Dine</a></li>
+      <li><a href="#spa">Spa</a></li>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#island">The island</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <p class="mobile-menu__lang">EN · <a href="#" data-lang-demo>ΕΛ</a> · <a href="#" data-lang-demo>DE</a></p>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Hero -->
+<section class="hero" id="top" aria-label="Welcome">
+  <div class="hero__media media" data-media="hero.mp4 + hero-poster.jpg">
+    <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="media/hero-poster.jpg" data-hero-video>
+      <source src="media/hero.webm" type="video/webm">
+      <source src="media/hero.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="hero__content">
+    <p class="eyebrow eyebrow--light">Welcome to</p>
+    <h1 class="hero__title">Kalyra</h1>
+    <p class="hero__sub">Resort &amp; Spa · Aegean Sea</p>
+
+    <a class="btn btn--light hero__cta" href="#welcome">Discover Kalyra</a>
+  </div>
+  <button class="hero__pause" type="button" aria-pressed="false" data-video-toggle>
+    <span class="sr-only">Pause background video</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14M16 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg>
+  </button>
+  <a class="hero__scroll" href="#welcome"><span class="sr-only">Scroll to the introduction</span><span aria-hidden="true"></span></a>
+</section>
+
+<!-- Welcome -->
+<section class="section welcome" id="welcome" aria-labelledby="welcome-title">
+  <div class="wrap welcome__grid">
+    <div class="welcome__text reveal">
+      <p class="eyebrow">Your home by the sea</p>
+      <h2 id="welcome-title" class="h2">White walls, blue water and nowhere you have to be.</h2>
+      <p>Kalyra sits on a quiet bay on the eastern side of the island, ten minutes from the old harbour town. Sixty-two rooms and suites look out over the Aegean, two pools step down towards our own sandy beach, and the day moves at the pace of the sea.</p>
+      <p>We are a family-run resort, now in our third generation. Ask us anything: the best beach for this afternoon's wind, a table at the harbour or an early breakfast before your boat.</p>
+      <ul class="facts">
+        <li><b>62</b><span>rooms &amp; suites</span></li>
+        <li><b>2</b><span>sea-view pools</span></li>
+        <li><b>3</b><span>restaurants &amp; bars</span></li>
+        <li><b>180 m</b><span>private beach</span></li>
+      </ul>
+    </div>
+    <figure class="welcome__arch reveal">
+      <div class="arch media" data-media="welcome.jpg">
+        <img src="media/welcome.jpg" alt="Infinity pool with sun loungers looking out over the sea" width="1200" height="1500" loading="lazy" decoding="async">
+      </div>
+      <figcaption>The upper pool at golden hour</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Rooms -->
+<section class="section section--mist" id="stay" aria-labelledby="stay-title">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Stay</p>
+      <h2 id="stay-title" class="h2">Rooms &amp; suites</h2>
+      <p class="head__intro">Every room has a private balcony or terrace, rain shower, Nespresso machine and fast Wi‑Fi. Prices are per night for two, breakfast included.</p>
+    </div>
+    <div class="rooms">
+      <article class="room reveal">
+        <a class="room__img media" href="#contact" data-media="room-1.jpg"><img src="media/room-1.jpg" alt="Bright double room with white linen and a view to the garden" width="900" height="1100" loading="lazy" decoding="async"></a>
+        <div class="room__body">
+          <h3 class="h3">Garden Double Room</h3>
+          <ul class="room__spec"><li>24 m²</li><li>Up to 2 guests</li><li>Garden view</li></ul>
+          <div class="room__foot">
+            <p class="price"><span>from</span> €180 <span>/ night</span></p>
+          </div>
+        </div>
+      </article>
+      <article class="room reveal">
+        <a class="room__img media" href="#contact" data-media="room-2.jpg"><img src="media/room-2.jpg" alt="Junior suite with a balcony facing the sea" width="900" height="1100" loading="lazy" decoding="async"></a>
+        <div class="room__body">
+          <h3 class="h3">Sea View Junior Suite</h3>
+          <ul class="room__spec"><li>36 m²</li><li>Up to 3 guests</li><li>Sea view</li></ul>
+          <div class="room__foot">
+            <p class="price"><span>from</span> €260 <span>/ night</span></p>
+          </div>
+        </div>
+      </article>
+      <article class="room reveal">
+        <span class="room__tag">Most loved</span>
+        <a class="room__img media" href="#contact" data-media="room-3.jpg"><img src="media/room-3.jpg" alt="Suite terrace with a private plunge pool above the sea" width="900" height="1100" loading="lazy" decoding="async"></a>
+        <div class="room__body">
+          <h3 class="h3">Suite with Private Pool</h3>
+          <ul class="room__spec"><li>48 m²</li><li>Up to 2 guests</li><li>Sea view · private pool</li></ul>
+          <div class="room__foot">
+            <p class="price"><span>from</span> €390 <span>/ night</span></p>
+          </div>
+        </div>
+      </article>
+      <article class="room reveal">
+        <a class="room__img media" href="#contact" data-media="room-4.jpg"><img src="media/room-4.jpg" alt="Family suite living room with two bedrooms and a terrace" width="900" height="1100" loading="lazy" decoding="async"></a>
+        <div class="room__body">
+          <h3 class="h3">Two-Bedroom Family Suite</h3>
+          <ul class="room__spec"><li>70 m²</li><li>Up to 5 guests</li><li>Side sea view</li></ul>
+          <div class="room__foot">
+            <p class="price"><span>from</span> €420 <span>/ night</span></p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Offers -->
+<section class="section section--night" id="offers" aria-labelledby="offers-title">
+  <div class="wrap">
+    <div class="head head--center reveal">
+      <p class="eyebrow eyebrow--sky">Offers for 2027</p>
+      <h2 id="offers-title" class="h2">Promos &amp; offers</h2>
+    </div>
+    <div class="offers">
+      <article class="offer reveal">
+        <div class="offer__img media" data-media="offer-1.jpg"><img src="media/offer-1.jpg" alt="Two glasses raised over the pool" width="900" height="640" loading="lazy" decoding="async"></div>
+        <p class="offer__badge">−15%</p>
+        <h3 class="h3">Early booking</h3>
+        <p>Book before 31 March 2027 for any stay between May and October, and save 15% on every night.</p>
+        <p class="offer__terms">Non-refundable rate · stays 1 May to 20 Oct 2027</p>
+        <a class="link link--light" href="#contact">Ask about this offer</a>
+      </article>
+      <article class="offer reveal">
+        <div class="offer__img media" data-media="offer-3.jpg"><img src="media/offer-3.jpg" alt="Dinner table set beside the pool" width="900" height="640" loading="lazy" decoding="async"></div>
+        <p class="offer__badge">Honeymoon</p>
+        <h3 class="h3">Island honeymoon</h3>
+        <p>A suite upgrade on arrival, champagne in the room, a couples' massage and a private boat trip to the hidden coves.</p>
+        <p class="offer__terms">Minimum 5 nights · within 12 months of your wedding</p>
+        <a class="link link--light" href="#contact">Ask about this offer</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Dining & Spa -->
+<section class="section" aria-label="Dining and spa">
+  <div class="wrap duo">
+    <article class="duo__item reveal" id="dine">
+      <div class="duo__img media" data-media="dining.jpg"><img src="media/dining.jpg" alt="Candlelit dinner table on a terrace above the sea" width="1200" height="900" loading="lazy" decoding="async"></div>
+      <p class="eyebrow">Dine</p>
+      <h2 class="h2 h2--sm">Thalami, our restaurant by the water</h2>
+      <p>Fish from the morning boats, vegetables from our own garden and olive oil pressed in the village. Breakfast on the terrace, long lunches at the beach bar, dinner under the stars.</p>
+      <dl class="hours"><div><dt>Breakfast</dt><dd>07:30 – 10:30</dd></div><div><dt>Beach bar</dt><dd>11:00 – 19:00</dd></div><div><dt>Dinner</dt><dd>19:30 – 23:00</dd></div></dl>
+    </article>
+    <article class="duo__item reveal" id="spa">
+      <div class="duo__img media" data-media="spa.jpg"><img src="media/spa.jpg" alt="Calm spa treatment room in soft daylight" width="1200" height="900" loading="lazy" decoding="async"></div>
+      <p class="eyebrow">Spa</p>
+      <h2 class="h2 h2--sm">The Salt Spa</h2>
+      <p>Massages with island herbs, a sea-salt scrub, a hammam and an indoor pool for the windy days. Book a treatment before you arrive and we will keep your favourite time.</p>
+      <dl class="hours"><div><dt>Treatments</dt><dd>10:00 – 20:00</dd></div><div><dt>Indoor pool &amp; hammam</dt><dd>08:00 – 21:00</dd></div></dl>
+    </article>
+  </div>
+</section>
+
+<!-- Island -->
+<section class="section" id="island" aria-labelledby="island-title">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">The island</p>
+      <h2 id="island-title" class="h2">Days worth getting up for</h2>
+      <p class="head__intro">Our concierge plans it with you, from the old harbour town to a quiet cove.</p>
+    </div>
+    <div class="island">
+      <article class="tile tile--tall reveal">
+        <div class="tile__img media" data-media="island-1.jpg"><img src="media/island-1.jpg" alt="Whitewashed village lane with blue doors and bougainvillea" width="900" height="1200" loading="lazy" decoding="async"></div>
+        <div class="tile__text"><h3 class="h3">The old harbour town</h3><p>10 minutes by car · lanes, tavernas and sunset</p></div>
+      </article>
+      <article class="tile reveal">
+        <div class="tile__img media" data-media="island-2.jpg"><img src="media/island-2.jpg" alt="Quiet sandy cove with clear turquoise water" width="900" height="640" loading="lazy" decoding="async"></div>
+        <div class="tile__text"><h3 class="h3">Hidden coves</h3><p>Five beaches within 20 minutes</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="section section--mist" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="head head--center reveal">
+      <p class="eyebrow">Guests say</p>
+      <h2 id="reviews-title" class="h2">4.8 out of 5 from 1,200 stays</h2>
+      <p class="demo-note">Sample reviews for this design concept</p>
+    </div>
+    <div class="reviews">
+      <blockquote class="review reveal"><p>“The view from our suite made it hard to leave in the mornings. Staff remembered our names from day one.”</p><footer>Sample review · couple, September</footer></blockquote>
+      <blockquote class="review reveal"><p>“Perfect for the kids and still calm. The family suite had real space, and dinner at Thalami was the best of the trip.”</p><footer>Sample review · family, July</footer></blockquote>
+      <blockquote class="review reveal"><p>“Easy to reach before we arrived and wonderful once we were there. Reception answered every question on WhatsApp within minutes.”</p><footer>Sample review · friends, June</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer" id="contact">
+  <div class="wrap footer__grid">
+    <div>
+      <h2 class="footer__h">Contact</h2>
+      <p>Kalyra Resort &amp; Spa<br>Aegean Sea, Greece</p>
+      <p><a href="tel:+302100000000">+30 210 000 0000</a><br><a href="mailto:stay@kalyra.example">stay@kalyra.example</a></p>
+    </div>
+    <div>
+      <h2 class="footer__h">Season 2027</h2>
+      <p>Open 1 May to 20 October<br>Reception 24 hours</p>
+      <p>Check-in from 15:00<br>Check-out until 11:00</p>
+    </div>
+    <div>
+      <h2 class="footer__h">Stay in touch</h2>
+      <p>Offers and island news, twice a season.</p>
+      <form class="news" data-news>
+        <label class="sr-only" for="news-email">Email address</label>
+        <input id="news-email" type="email" placeholder="Your email" required>
+        <button class="btn btn--sky btn--sm" type="submit">Sign up</button>
+      </form>
+      <ul class="social">
+        <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a></li>
+        <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer__word" aria-hidden="true">Kalyra</p>
+  <div class="wrap footer__base">
+    <p>© 2027 Kalyra Resort &amp; Spa · <a href="#">Privacy</a> · <a href="#">Terms</a></p>
+    <p>A design concept by <a href="../../index.html">Oikos</a>. Names, texts, prices and photographs are placeholders.</p>
+  </div>
+</footer>
+
+<!-- Mobile booking bar -->
+<div class="mbar" data-mbar>
+  <a href="tel:+302100000000" class="mbar__ico" aria-label="Call reception"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+  <a href="https://wa.me/302100000000" class="mbar__ico" aria-label="Message us on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8c-1-.4-1.9-1.3-2.3-2.3l.8-1-1-2z"/></svg></a>
+  <a href="#contact" class="btn btn--sea mbar__book">Contact us</a>
+</div>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+
+<script src="script.js"></script>
+</body>
+</html>
