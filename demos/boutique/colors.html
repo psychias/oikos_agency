@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Aethra · Colour options</title>
+<style>
+@font-face{font-family:"DM Serif Display";src:url(fonts/dm-serif-display.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"DM Serif Display";font-style:italic;src:url(fonts/dm-serif-display-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Manrope;src:url(fonts/manrope.woff2) format("woff2");font-weight:400 700;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{font:400 16px/1.6 Manrope,system-ui,sans-serif;background:#fff;color:#222}
+.top{padding:28px clamp(20px,5vw,64px);border-bottom:1px solid #ddd;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;font-size:.9rem}
+.top a{color:#555}
+.intro{padding:40px clamp(20px,5vw,64px) 8px;max-width:900px}
+.intro h1{font:400 clamp(2rem,4vw,3rem)/1.1 "DM Serif Display",serif}
+.intro p{margin-top:10px;color:#555}
+.opt{margin:40px clamp(20px,5vw,64px);border:1px solid #ddd;border-radius:6px;overflow:hidden}
+.opt__head{padding:18px 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;border-bottom:1px solid #ddd;background:#faf9f6}
+.opt__head h2{font:400 1.6rem/1 "DM Serif Display",serif}
+.opt__head span{color:#666;font-size:.9rem}
+.sw{display:grid;grid-template-columns:repeat(5,1fr)}
+.sw div{padding:70px 14px 14px;font-size:.8rem;line-height:1.4}
+.sw b{display:block;font-size:.9rem}
+.mock{background:var(--bg);color:var(--ink)}
+.mock nav{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;font-size:.85rem}
+.mock nav .logo{font:400 1.4rem "DM Serif Display",serif;color:var(--olive)}
+.mock nav ul{display:flex;gap:26px;list-style:none;padding:0}
+.hero{padding:70px 40px 80px;text-align:center}
+.hero .eyebrow{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;color:var(--brown)}
+.hero h3{font:400 clamp(4rem,10vw,7.5rem)/1 "DM Serif Display",serif;color:var(--olive);margin:12px 0}
+.hero p{max-width:520px;margin:0 auto;color:var(--ink)}
+.hero .btn{display:inline-block;margin-top:28px;padding:13px 28px;background:var(--olive);color:var(--bg);border-radius:2px;font-weight:600;font-size:.9rem}
+.hero .btn2{display:inline-block;margin:28px 0 0 10px;padding:12px 26px;border:1.5px solid var(--olive);color:var(--olive);border-radius:2px;font-weight:600;font-size:.9rem}
+.story{display:grid;grid-template-columns:1fr 1fr;background:var(--card)}
+.story .pic{min-height:260px;background:linear-gradient(160deg,var(--olive),var(--brown))}
+.story .txt{padding:48px 40px}
+.story h4{font:400 2rem/1.15 "DM Serif Display",serif;color:var(--olive)}
+.story h4 em{color:var(--brown)}
+.story p{margin-top:14px}
+.foot{background:var(--deep);color:var(--bg);padding:26px 40px;display:flex;justify-content:space-between;font-size:.85rem}
+.foot b{font:400 1.3rem "DM Serif Display",serif;color:var(--brown2)}
+.chk{padding:14px 24px;font-size:.82rem;color:#444;border-top:1px solid #ddd;background:#faf9f6;display:flex;gap:22px;flex-wrap:wrap}
+@media(max-width:700px){.sw{grid-template-columns:repeat(3,1fr)}.story{grid-template-columns:1fr}.mock nav ul{display:none}}
+</style>
+</head>
+<body>
+<div class="top"><b>Aethra · colour options</b><a href="../../index.html#concepts">← Back to all concepts</a></div>
+<div class="intro">
+<h1>Olive green with beige</h1>
+<p>Three ways to combine them, from the most earthy to the lightest. Each preview follows the page order you asked for: first the name, then the story, then the rest. Tell me the letter you like, A, B or C, and I'll apply it to the whole site.</p>
+</div>
+<div id="opts"></div>
+<script>
+const O=[
+{k:'A',n:'Olive & Linen',d:'Deep olive, warm and classic. The most "hotel".',
+ c:{olive:['Olive','#59602F'],bg:['Linen','#F3ECDD'],card:['Beige','#E8DCC4'],brown:['Light brown','#8F6B43'],deep:['Dark olive','#26281A']},brown2:'#D2B48A'},
+{k:'B',n:'Olive & Sand',d:'Softer olive with warmer sand. Friendly and sunny.',
+ c:{olive:['Olive','#6A7240'],bg:['Cream','#F7F1E3'],card:['Sand','#EADFC8'],brown:['Caramel','#9A7249'],deep:['Deep green','#2A2E1B']},brown2:'#D9BC8E'},
+{k:'C',n:'Olive Grove',d:'Lighter, sage-like olive. Airy and calm.',
+ c:{olive:['Sage olive','#6F7745'],bg:['Ivory','#FAF6EC'],card:['Oat','#EFE6D2'],brown:['Light brown','#9C7B57'],deep:['Grove','#2F3321']},brown2:'#DCC29A'}
+];
+const lum=h=>{const v=[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255).map(x=>x<=.03928?x/12.92:Math.pow((x+.055)/1.055,2.4));return .2126*v[0]+.7152*v[1]+.0722*v[2]};
+const cr=(a,b)=>{const x=lum(a),y=lum(b);return ((Math.max(x,y)+.05)/(Math.min(x,y)+.05)).toFixed(2)};
+document.getElementById('opts').innerHTML=O.map(o=>{
+ const c=o.c, h=Object.fromEntries(Object.entries(c).map(([k,v])=>[k,v[1]]));
+ const ink=h.deep;
+ const sw=Object.values(c).map(([n,x])=>`<div style="background:${x};color:${lum(x)>.4?'#222':'#fff'}"><b>${n}</b>${x}</div>`).join('');
+ return `<section class="opt" style="--olive:${h.olive};--bg:${h.bg};--card:${h.card};--brown:${h.brown};--deep:${h.deep};--brown2:${o.brown2};--ink:${ink}">
+ <div class="opt__head"><h2>${o.k} · ${o.n}</h2><span>${o.d}</span></div>
+ <div class="sw">${sw}</div>
+ <div class="mock">
+  <nav><span class="logo">Aethra</span><ul><li>Our story</li><li>Rooms</li><li>A day here</li><li>The village</li></ul><span>Write to us</span></nav>
+  <div class="hero"><div class="eyebrow">Boutique hotel · 11 rooms</div><h3>Aethra</h3>
+   <p>A stone house in the mountains, with a fire already lit.</p>
+   <a class="btn">See the rooms</a><a class="btn2">Our story</a></div>
+  <div class="story"><div class="pic"></div><div class="txt"><h4>The story of <em>Aethra</em></h4>
+   <p>Three generations, one stone house and a village that still wakes to woodsmoke. We kept the walls, lit the fire and opened the door.</p></div></div>
+  <div class="foot"><b>Aethra</b><span>Rooms · A day here · The village · Contact</span></div>
+ </div>
+ <div class="chk"><span>Olive on ${c.bg[0]}: <b>${cr(h.olive,h.bg)}</b></span><span>Light brown on ${c.bg[0]}: <b>${cr(h.brown,h.bg)}</b></span><span>Text on ${c.bg[0]}: <b>${cr(ink,h.bg)}</b></span><span>(4.5 or more is good for text)</span></div>
+ </section>`}).join('');
+</script>
+</body>
+</html>
