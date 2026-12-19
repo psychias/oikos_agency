@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aethra · Brand board · Boutique concept by Oikos</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"DM Serif Display";src:url("fonts/dm-serif-display-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Manrope";src:url("fonts/manrope.woff2") format("woff2");font-weight:400 700;font-display:swap}
+
+:root{
+  --charcoal:#26281A; --slate:#3A3C2A; --limestone:#F3ECDD; --sand:#E8DCC4;
+  --ember:#8F6B43; --ember-d:#765736; --moss:#59602F; --brass:#D2B48A; --muted:#59574A; --line:#D9CFBD;
+  --serif:"DM Serif Display",Georgia,serif; --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--limestone);color:var(--charcoal);font:400 1rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+ul{padding:0;list-style:none}
+.wrap{width:min(1160px,100% - 2*clamp(1.25rem,5vw,3rem));margin-inline:auto}
+.sec{padding-block:clamp(3.5rem,8vw,6rem);border-top:1px solid var(--line)}
+.num{font:700 .72rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--moss);margin-bottom:1rem}
+.h2{font:400 clamp(2rem,4vw,3.1rem)/1.05 var(--serif);margin-bottom:1.2rem;color:var(--moss)}
+.lead{max-width:640px;color:var(--muted);font-size:1.06rem}
+.note{font-size:.85rem;color:var(--muted)}
+
+/* Ribbon */
+.ribbon{background:var(--charcoal);color:#BDB4A6;font-size:.78rem;text-align:center;padding:.55rem 1rem}
+.ribbon b{color:#fff}
+.ribbon a{color:var(--brass)}
+
+/* Cover */
+.cover{background:radial-gradient(70% 90% at 78% 100%,rgba(143,107,67,.45),transparent 60%),radial-gradient(50% 60% at 20% 0%,rgba(210,180,138,.18),transparent 70%),var(--charcoal);color:var(--limestone);padding-block:clamp(5rem,14vw,10rem)}
+.cover__in{display:grid;gap:2rem;justify-items:start}
+.lockup{display:flex;align-items:center;gap:1.1rem}
+.lockup svg{width:64px;height:64px}
+.word{font:400 clamp(4rem,12vw,8.5rem)/.9 var(--serif);letter-spacing:.01em}
+.cover .tag{font:600 .78rem/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--brass)}
+.cover .line{font:italic 400 clamp(1.5rem,3vw,2.2rem)/1.3 var(--serif);max-width:720px;color:#E9E1D3}
+
+/* Idea */
+.idea{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.greek{font:400 clamp(3rem,7vw,5rem)/1 Georgia,"Times New Roman",serif;color:var(--ember)}
+.def{margin-top:.8rem;font-size:.95rem;color:var(--muted)}
+.words{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.words li{border:1px solid var(--charcoal);border-radius:999px;padding:.45rem 1rem;font-weight:600;font-size:.85rem}
+
+/* Logo */
+.logos{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.logo-tile{aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;position:relative}
+.logo-tile .lockup svg{width:40px;height:40px}
+.logo-tile .lockup span{font:400 2.4rem/1 var(--serif)}
+.logo-tile small{position:absolute;left:1rem;bottom:.9rem;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.t-light{background:#fff;border:1px solid var(--line);color:var(--moss)}
+.t-dark{background:var(--charcoal);color:var(--limestone)}
+.t-ember{background:var(--moss);color:var(--limestone)}
+.t-dark path,.t-ember path{stroke:var(--limestone)}
+.t-ember circle{fill:var(--brass)}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:1.8rem}
+.rules b{display:block;margin-bottom:.25rem}
+
+/* Colour */
+.swatches{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem;margin-top:2rem}
+.sw{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.sw i{display:block;height:120px}
+.sw div{padding:.85rem .9rem 1rem}
+.sw b{display:block;font-size:.95rem}
+.sw code{font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted)}
+.sw p{font-size:.78rem;color:var(--muted);margin-top:.35rem;line-height:1.4}
+.ratio{display:flex;height:16px;border-radius:999px;overflow:hidden;margin-top:1.6rem}
+.ratio span:nth-child(1){flex:50;background:var(--limestone);border:1px solid var(--line)}
+.ratio span:nth-child(2){flex:20;background:var(--moss)}
+.ratio span:nth-child(3){flex:15;background:var(--sand)}
+.ratio span:nth-child(4){flex:10;background:var(--charcoal)}
+.ratio span:nth-child(5){flex:5;background:var(--ember)}
+
+/* Type */
+.type{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);margin-top:2rem}
+.spec{border-top:1px solid var(--charcoal);padding-top:1.2rem}
+.spec .name{font:700 .72rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem}
+.big{font:400 clamp(3rem,6vw,4.6rem)/1 var(--serif)}
+.big em{color:var(--ember)}
+.abc{font:400 1.6rem/1.3 var(--serif);margin-top:1rem;color:var(--slate)}
+.body-spec{font-size:1.15rem;line-height:1.6}
+.scale{margin-top:2.2rem;display:grid;gap:.9rem}
+.scale div{display:flex;align-items:baseline;gap:1.2rem;border-bottom:1px solid var(--line);padding-bottom:.9rem}
+.scale small{flex:0 0 110px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* Voice */
+.voice{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.6rem}
+.card h3{font:700 .78rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem}
+.card li{padding:.5rem 0;border-bottom:1px solid #EEE7DA}
+.card li:last-child{border:0}
+.yes h3{color:var(--moss)} .no h3{color:var(--ember-d)}
+.no li{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(143,107,67,.5)}
+.samples{margin-top:1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.samples .card p{font:400 1.35rem/1.35 var(--serif)}
+.samples small{display:block;margin-top:.8rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* Photography */
+.mood{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:1rem;margin-top:2rem}
+.mood div{border-radius:14px;position:relative;overflow:hidden;color:#fff;display:flex;align-items:flex-end;padding:1rem;font-size:.82rem;font-weight:600;letter-spacing:.02em}
+.mood div::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.45))}
+.mood span{position:relative;z-index:1}
+.m1{grid-row:span 2;background:radial-gradient(40% 35% at 32% 70%,#F0A060,transparent 70%),radial-gradient(30% 25% at 32% 72%,#FFD9A0,transparent 70%),linear-gradient(160deg,#4A3E33,#231E1A 70%)}
+.m2{background:linear-gradient(180deg,#C9CFCF,#8E9A90 55%,#5F6B4C)}
+.m3{background:linear-gradient(135deg,#E9E1D3,#CBBFA9)}
+.m4{background:linear-gradient(160deg,#7A6F60,#3A3631)}
+.m5{background:radial-gradient(60% 60% at 70% 30%,#F3D6A6,transparent 70%),linear-gradient(160deg,#B98A55,#6E4A2B)}
+.shots{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.shots li{background:var(--sand);border-radius:999px;padding:.4rem .9rem;font-size:.85rem}
+
+/* Compare */
+table{width:100%;border-collapse:collapse;margin-top:2rem;font-size:.95rem}
+th,td{text-align:left;padding:.85rem 1rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+td:first-child{font-weight:700;width:22%}
+td:last-child{background:#fff}
+
+/* Preview */
+.preview{margin-top:2rem;border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(31,28,25,.6)}
+.pv-bar{background:#E3DACA;height:30px;display:flex;align-items:center;gap:6px;padding:0 13px}
+.pv-bar i{width:9px;height:9px;border-radius:50%;background:#C2B7A3}
+.pv{position:relative;min-height:520px;color:var(--limestone);background:radial-gradient(35% 40% at 70% 78%,rgba(240,150,80,.55),transparent 70%),radial-gradient(18% 20% at 70% 80%,rgba(255,215,160,.6),transparent 70%),linear-gradient(180deg,rgba(31,28,25,.2),rgba(31,28,25,.75)),linear-gradient(160deg,#6B5E50,#2A2420 65%);display:flex;flex-direction:column;padding:1.4rem 2rem 2.4rem}
+.pv nav{display:flex;align-items:center;justify-content:space-between;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+.pv nav .lockup svg{width:30px;height:30px}
+.pv nav .lockup span{font:400 1.6rem/1 var(--serif);letter-spacing:.02em;text-transform:none}
+.pv nav ul{display:flex;gap:1.6rem}
+.pv nav a{color:inherit;text-decoration:none}
+.pv .pill{border:1px solid rgba(244,239,230,.6);border-radius:999px;padding:.55rem 1rem}
+.pv-body{margin-top:auto;max-width:640px}
+.pv-body p:first-child{font:600 .72rem/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--brass);margin-bottom:1rem}
+.pv-body h3{font:400 clamp(2.4rem,5vw,4.2rem)/1.02 var(--serif)}
+.pv-body h3 em{color:#F0B98A}
+.pv-body .btn{display:inline-block;margin-top:1.6rem;background:var(--limestone);color:var(--charcoal);border-radius:999px;padding:.85rem 1.4rem;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+
+footer{padding:2.5rem 0 3rem;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+
+@media (max-width:900px){
+  .idea,.type,.voice{grid-template-columns:1fr}
+  .logos,.rules,.samples{grid-template-columns:1fr}
+  .swatches{grid-template-columns:repeat(3,1fr)}
+  .mood{grid-template-columns:1fr 1fr;grid-template-rows:240px 160px 160px}
+  .m1{grid-column:span 2;grid-row:auto}
+  .pv nav ul{display:none}
+  td:first-child{width:auto}
+}
+@media (max-width:520px){.swatches{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<div class="ribbon">Brand board for a <b>boutique hotel concept by Oikos</b>. Aethra is a fictional hotel. <a href="../../index.html#concepts">Back to Oikos</a></div>
+
+<!-- Cover -->
+<header class="cover">
+  <div class="wrap cover__in">
+    <p class="tag">Boutique hotel · Rhodes, Dodecanese</p>
+    <div class="lockup">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 39 24 8l19 31" stroke="#F3ECDD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 39h28" stroke="#F3ECDD" stroke-width="2.2" stroke-linecap="round"/><circle cx="24" cy="31" r="3.4" fill="#8F6B43"/></svg>
+      <h1 class="word">Aethra</h1>
+    </div>
+    <p class="line">Clear Aegean air, a stone house and a fire already lit.</p>
+  </div>
+</header>
+
+<main>
+
+<!-- 01 Idea -->
+<section class="sec">
+  <div class="wrap idea">
+    <div>
+      <p class="num">01 · The idea</p>
+      <h2 class="h2">A small stone house where the day slows down.</h2>
+      <p class="lead">Aethra is an eleven-room boutique hotel in a fictional stone village on Rhodes: stone walls, wooden beams, a fireplace in every room and an olive grove below the terrace. The website should feel like stepping inside: warm, quiet and personal. It is the opposite of a resort: no long facility lists, few rooms, each shown large, and the owners' own voice.</p>
+      <ul class="words"><li>Intimate</li><li>Warm</li><li>Handmade</li><li>Unhurried</li><li>Honest</li></ul>
+    </div>
+    <div>
+      <p class="greek" lang="el">Αίθρα</p>
+      <p class="def"><b>aethra</b> · ancient Greek · the clear, bright upper air of a fine day. Easy to say in any language (AY-thra), short, and it carries the place: sea air, light and calm.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 Logo -->
+<section class="sec">
+  <div class="wrap">
+    <p class="num">02 · Logo</p>
+    <h2 class="h2">A roof, a hill and the fire inside.</h2>
+    <p class="lead">One line draws both the hill and the pitched roof of the house. The warm brown dot is the hearth, the warm heart of the place. The wordmark is set in DM Serif Display.</p>
+    <div class="logos">
+      <div class="logo-tile t-light"><div class="lockup"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 39 24 8l19 31" stroke="#59602F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 39h28" stroke="#59602F" stroke-width="2.4" stroke-linecap="round"/><circle cx="24" cy="31" r="3.4" fill="#8F6B43"/></svg><span>Aethra</span></div><small>Primary · on light</small></div>
+      <div class="logo-tile t-dark"><div class="lockup"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 39 24 8l19 31" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 39h28" stroke-width="2.4" stroke-linecap="round"/><circle cx="24" cy="31" r="3.4" fill="#8F6B43"/></svg><span>Aethra</span></div><small>Reversed · on dark olive</small></div>
+      <div class="logo-tile t-ember"><div class="lockup"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 39 24 8l19 31" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 39h28" stroke-width="2.4" stroke-linecap="round"/><circle cx="24" cy="31" r="3.4"/></svg><span>Aethra</span></div><small>Main colour · on olive</small></div>
+    </div>
+    <div class="rules">
+      <p><b>Clear space</b><span class="note">Keep space equal to the height of the dot ×3 on every side.</span></p>
+      <p><b>Minimum size</b><span class="note">Mark 20 px wide on screen. Below that, use the wordmark alone.</span></p>
+      <p><b>Favicon</b><span class="note">The mark alone, without the wordmark.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 Colour -->
+<section class="sec">
+  <div class="wrap">
+    <p class="num">03 · Colour</p>
+    <h2 class="h2">Olive trees, linen and warm wood.</h2>
+    <p class="lead">Olive is the main colour: the logo, headings and buttons. Linen and beige are the calm background, like whitewashed stone and old linen. Light brown is used sparingly, like the wood of the beams.</p>
+    <div class="swatches">
+      <div class="sw"><i style="background:#59602F"></i><div><b>Olive</b><code>#59602F</code><p>Main colour: logo, headings, buttons</p></div></div>
+      <div class="sw"><i style="background:#F3ECDD"></i><div><b>Linen</b><code>#F3ECDD</code><p>Page background</p></div></div>
+      <div class="sw"><i style="background:#E8DCC4"></i><div><b>Beige</b><code>#E8DCC4</code><p>Panels, story sections</p></div></div>
+      <div class="sw"><i style="background:#8F6B43"></i><div><b>Light brown</b><code>#8F6B43</code><p>Accent, large italic words</p></div></div>
+      <div class="sw"><i style="background:#26281A"></i><div><b>Dark olive</b><code>#26281A</code><p>Text, dark sections</p></div></div>
+      <div class="sw"><i style="background:#D2B48A"></i><div><b>Tan</b><code>#D2B48A</code><p>Small accents on dark</p></div></div>
+    </div>
+    <div class="ratio" role="img" aria-label="Colour balance: 50% linen, 20% olive, 15% beige, 10% dark olive, 5% light brown"><span></span><span></span><span></span><span></span><span></span></div>
+    <p class="note" style="margin-top:.6rem">Balance: 50 linen · 20 olive · 15 beige · 10 dark olive · 5 light brown. Olive (5.7:1) and dark olive (14:1) on linen pass WCAG AA for text. Light brown (4.1:1) is for large text only; for small brown text use #765736.</p>
+  </div>
+</section>
+
+<!-- 04 Type -->
+<section class="sec">
+  <div class="wrap">
+    <p class="num">04 · Typography</p>
+    <h2 class="h2">A strong serif with a quiet companion.</h2>
+    <div class="type">
+      <div class="spec">
+        <p class="name">Headlines · DM Serif Display</p>
+        <p class="big">Eleven rooms, <em>one fire</em> each.</p>
+        <p class="abc">Aa Bb Cc · <i>Aa Bb Cc</i> · 0123456789</p>
+      </div>
+      <div class="spec">
+        <p class="name">Text · Manrope</p>
+        <p class="body-spec">Breakfast is served by the fireplace until eleven: eggs from the village, thyme honey and bread baked in the morning. Ask us for the path down to the cove.</p>
+        <p class="abc" style="font-family:var(--sans);font-size:1.1rem">Regular 400 · <b>Bold 700</b> · Labels in uppercase with wide spacing</p>
+      </div>
+    </div>
+    <div class="scale">
+      <div><small>Display</small><span style="font:400 3rem/1 var(--serif)">Aethra</span></div>
+      <div><small>Heading</small><span style="font:400 2rem/1.1 var(--serif)">The Hearth Room</span></div>
+      <div><small>Label</small><span style="font:700 .75rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--moss)">Stay · 11 rooms</span></div>
+      <div><small>Body</small><span>Stone walls, a wood-burning fireplace and a window onto the valley.</span></div>
+    </div>
+    <p class="note" style="margin-top:1rem">Both fonts are free (SIL Open Font License) and hosted with the site, so the pages load fast and make no outside requests.</p>
+  </div>
+</section>
+
+<!-- 05 Voice -->
+<section class="sec">
+  <div class="wrap">
+    <p class="num">05 · Tone of voice</p>
+    <h2 class="h2">Like a host writing a note, not a brochure.</h2>
+    <p class="lead">First person plural, short sentences and real details. We describe what you will see, smell and do, and we never use empty superlatives.</p>
+    <div class="voice">
+      <div class="card yes"><h3>We say</h3><ul><li>The fire is lit by five.</li><li>Eleven rooms, so we know your name.</li><li>The path to the cove takes twenty minutes.</li><li>Our bread is baked next door.</li></ul></div>
+      <div class="card no"><h3>We don't say</h3><ul><li>Unparalleled luxury experience</li><li>World-class amenities</li><li>Your dream getaway awaits!</li><li>Book now, limited availability!!</li></ul></div>
+    </div>
+    <div class="samples">
+      <div class="card"><p>“A stone house above the Aegean, with a fire already lit.”</p><small>Hero line</small></div>
+      <div class="card"><p>“The Hearth Room: thick walls, a deep window seat and the valley at your feet.”</p><small>Room description</small></div>
+      <div class="card"><p>“Write to us. Sofia answers every message herself.”</p><small>Contact</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 Photography -->
+<section class="sec">
+  <div class="wrap">
+    <p class="num">06 · Photography</p>
+    <h2 class="h2">Close, warm and lived-in.</h2>
+    <p class="lead">Details over wide shots: texture, firelight, steam from a cup, morning mist on the hills. Warm light, low contrast and natural materials. People seen from behind or as hands only. The colour blocks below show the mood the photos should have.</p>
+    <div class="mood" role="img" aria-label="Mood colour studies: firelit room, misty valley, linen, stone, morning light">
+      <div class="m1"><span>Firelit room at dusk</span></div>
+      <div class="m2"><span>Morning mist, olive grove</span></div>
+      <div class="m3"><span>Linen and wool</span></div>
+      <div class="m4"><span>Stone and old wood</span></div>
+      <div class="m5"><span>Breakfast in low sun</span></div>
+    </div>
+    <ul class="shots"><li>Fireplace with a chair</li><li>Stone wall texture</li><li>Bed with wool throw</li><li>Coffee cup with steam</li><li>Terrace over the sea</li><li>Village lane, stone steps</li><li>Hands kneading bread</li><li>Thyme, figs and honey</li><li>Path down to the cove</li></ul>
+  </div>
+</section>
+
+<!-- 07 Compare -->
+<section class="sec">
+  <div class="wrap">
+    <p class="num">07 · How it differs from Kalyra</p>
+    <h2 class="h2">Two concepts, two different clients.</h2>
+    <table>
+      <thead><tr><th></th><th>Kalyra · Resort &amp; Spa</th><th>Aethra · Boutique</th></tr></thead>
+      <tbody>
+        <tr><td>Setting</td><td>Aegean island, seaside</td><td>Stone village on Rhodes, olive trees and the sea</td></tr>
+        <tr><td>Size</td><td>62 rooms</td><td>11 rooms</td></tr>
+        <tr><td>Colours</td><td>Aegean blue and white</td><td>Olive, linen, beige, light brown</td></tr>
+        <tr><td>Type</td><td>Light, airy serif (Cormorant)</td><td>Bold, warm serif (DM Serif Display)</td></tr>
+        <tr><td>Hero</td><td>Wide video of pool and sea</td><td>Close, slow image of a firelit room</td></tr>
+        <tr><td>Sells</td><td>Facilities and offers</td><td>Atmosphere and the hosts</td></tr>
+        <tr><td>Sections</td><td>Rooms, offers, dining &amp; spa, island</td><td>Our story, rooms, a day here, the village, journal</td></tr>
+        <tr><td>Contact</td><td>Reception, WhatsApp</td><td>The owner writes back personally</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 08 Preview -->
+<section class="sec">
+  <div class="wrap">
+    <p class="num">08 · First look</p>
+    <h2 class="h2">How the home page could open.</h2>
+    <p class="lead">A sketch with colour in place of the photo. The real demo will use a warm photo or a slow video of a firelit room.</p>
+    <div class="preview">
+      <div class="pv-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="pv">
+        <nav aria-label="Preview navigation">
+          <div class="lockup"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 39 24 8l19 31" stroke="#F3ECDD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 39h28" stroke="#F3ECDD" stroke-width="2.4" stroke-linecap="round"/><circle cx="24" cy="31" r="3.4" fill="#8F6B43"/></svg><span>Aethra</span></div>
+          <ul><li>Our story</li><li>Rooms</li><li>A day here</li><li>The village</li></ul>
+          <span class="pill">Write to us</span>
+        </nav>
+        <div class="pv-body">
+          <p>Stone house · 11 rooms · 900 m</p>
+          <h3>A stone house above the Aegean, with a <em>fire already lit.</em></h3>
+          <span class="btn">See the rooms</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">Aethra is a fictional hotel created by Oikos as a design concept. Fonts: DM Serif Display and Manrope, SIL Open Font License.</div></footer>
+
+</body>
+</html>
